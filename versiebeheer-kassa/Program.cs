@@ -12,6 +12,7 @@ int prdaantal = int.Parse(Console.ReadLine() ?? "");
 decimal prdtotaal = prdprijs * prdaantal;
 decimal prdkorting = 0;
 
+
 if (prdtotaal >= 100)
 {
     prdkorting = prdtotaal * 0.10m;
@@ -24,6 +25,7 @@ else if (prdtotaal >= 50)
 decimal prdnakorting = prdtotaal - prdkorting;
 decimal prdbtw = prdnakorting * 0.21m;
 decimal prdtebetalen = prdnakorting + prdbtw;
+decimal prdsubtotaal = prdprijs * prdaantal;
 
 Console.WriteLine();
 Console.WriteLine("==========================");
@@ -32,7 +34,7 @@ Console.WriteLine("==========================");
 Console.WriteLine("Product: " + prdnaam);
 Console.WriteLine("Prijs per stuk: " + prdprijs.ToString("C"));
 Console.WriteLine("Aantal: " + prdaantal);
-Console.WriteLine("Subtotaal: " + prdtotaal.ToString("C"));
+Console.WriteLine("Subtotaal: " + prdsubtotaal.ToString("C"));
 Console.WriteLine("Korting: " + prdkorting.ToString("C"));
 Console.WriteLine("BTW: " + prdbtw.ToString("C"));
 Console.WriteLine("--------------------------");
