@@ -1,4 +1,4 @@
-﻿Console.WriteLine("=== Kassa ===");
+﻿Console.WriteLine("=== Jaydens Kassa ===");
 
 Console.Write("Productnaam: ");
 string a = Console.ReadLine() ?? "";
